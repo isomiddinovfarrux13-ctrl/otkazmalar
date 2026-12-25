@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tranzaksiya tekshiruvi</title>
+<title>O'tkazma tekshiruvi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -82,8 +82,8 @@
 </head>
 <body>
 <main class="sahifa">
-  <h1>Tranzaksiya tekshiruvi</h1>
-  <p class="tavsif">Tranzaksiya ma'lumotlarini kiriting yoki namuna tanlang. Model tranzaksiya firibgarlik bo'lish ehtimolini hisoblaydi.</p>
+  <h1>O'tkazma tekshiruvi</h1>
+  <p class="tavsif">O'tkazma ma'lumotlarini kiriting yoki namuna tanlang. Model o'tkazma firibgarlik bo'lish ehtimolini hisoblaydi.</p>
 
   <div class="joylash">
     <section>
@@ -184,7 +184,7 @@
       el("foiz").textContent = foiz + "%";
       el("hukm").textContent = d.natija === "noqonuniy"
         ? "Noqonuniy: firibgarlik ehtimoli yuqori"
-        : "Qonuniy: oddiy tranzaksiyaga o'xshaydi";
+        : "Qonuniy: oddiy o'tkazmaga o'xshaydi";
       el("tola").style.width = foiz + "%";
       el("belgi").style.left = (d.chegara * 100) + "%";
       el("boshXabar").style.display = "none";
